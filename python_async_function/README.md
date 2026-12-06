@@ -14,3 +14,5 @@ coroutines, asyncio, concurrent tasks, and random delays.
 ## Tasks
 
 - Task 0: The basics of async.
+
+- Task 1: Execute multiple coroutines concurrently and collect delays in completion order.
