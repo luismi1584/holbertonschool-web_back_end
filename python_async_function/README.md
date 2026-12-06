@@ -1,0 +1,16 @@
+# Python - Async
+
+This project introduces asynchronous programming in Python using
+coroutines, asyncio, concurrent tasks, and random delays.
+
+## Learning Objectives
+
+- Understand async and await syntax.
+- Execute asynchronous programs using asyncio.
+- Run concurrent coroutines.
+- Create asyncio tasks.
+- Use the random module.
+
+## Tasks
+
+- Task 0: The basics of async.
