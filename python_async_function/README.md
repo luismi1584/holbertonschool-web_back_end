@@ -16,3 +16,5 @@ coroutines, asyncio, concurrent tasks, and random delays.
 - Task 0: The basics of async.
 
 - Task 1: Execute multiple coroutines concurrently and collect delays in completion order.
+
+- Task 2: Measure the total concurrent execution time divided by the number of coroutines.
