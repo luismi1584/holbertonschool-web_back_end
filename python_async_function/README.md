@@ -18,3 +18,5 @@ coroutines, asyncio, concurrent tasks, and random delays.
 - Task 1: Execute multiple coroutines concurrently and collect delays in completion order.
 
 - Task 2: Measure the total concurrent execution time divided by the number of coroutines.
+
+- Task 3: Create and return an asyncio Task for a random delay coroutine.
