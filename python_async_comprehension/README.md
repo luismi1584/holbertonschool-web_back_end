@@ -12,3 +12,7 @@ asynchronous comprehensions, and generator type annotations.
 ## Tasks
 
 - Task 0: Async Generator.
+
+- Task 1: Collect random floats using an asynchronous comprehension.
+
+- Task 2: Measure the runtime of four concurrent async comprehensions.
