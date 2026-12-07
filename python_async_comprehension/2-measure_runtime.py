@@ -12,10 +12,5 @@ async_comprehension = __import__(
 async def measure_runtime() -> float:
     """Return the elapsed time of four concurrent comprehensions."""
     start = time.perf_counter()
-    await asyncio.gather(
-        async_comprehension(),
-        async_comprehension(),
-        async_comprehension(),
-        async_comprehension()
-    )
+    await asyncio.gather(*(async_comprehension() for _ in range(4)))
     return time.perf_counter() - start
